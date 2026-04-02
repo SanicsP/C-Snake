@@ -1,0 +1,13 @@
+/.vscode
+/build
+/CSFML
+/dlls
+*.exe
+*.dll
+*.ninja_log
+*.ninja_deps
+*.vcxproj
+*.filters
+*.a
+*.o
+*.lib
